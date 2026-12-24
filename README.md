@@ -7,7 +7,7 @@ It's a mod for [Windhawk](https://windhawk.net).
 
 ![Clean Start Menu on a Windows 11 desktop](images/hero.jpg)
 
-![Short video of the menu, the designs, the backgrounds and the effects](images/demo.webp)
+![Short video of the menu, the designs and the backgrounds](images/demo.webp)
 
 ## Designs
 
@@ -38,6 +38,8 @@ Ctrl+Shift+Enter starts a program as administrator.
 ## Effects
 
 They're off by default and work with every design.
+
+![Short video of the effects and the colors](images/effects.webp)
 
 * Glow: the menu lights up in the color of the app you're pointing at.
 * Light edge: a light follows your mouse along the edge of the menu.
