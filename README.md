@@ -1,83 +1,78 @@
 # Clean Start Menu
 
-**The two-column Start menu of Windows 7, redesigned for Windows 11.**
-Your apps on the left, your folders on the right, and a search that starts as you type.
-No ads, no recommendations, no web results.
+A Start menu with two columns like in Windows 7, but made to fit Windows 11. Your apps are
+on the left, your folders on the right. No ads, no recommended files, no web results.
 
-A mod for [Windhawk](https://windhawk.net).
+It's a mod for [Windhawk](https://windhawk.net).
 
 ![Clean Start Menu on a Windows 11 desktop](images/hero.jpg)
 
-![The menu in action: sorting apps, search, six designs, six backgrounds, the optional effects one by one, and colors](images/demo.webp)
+![Short video of the menu, the designs, the backgrounds and the effects](images/demo.webp)
 
-## Six designs
+## Designs
 
-Standard, Round, Split, Slim, Header and Grid. Switch at any time on the **Settings** tab.
+There are six: Standard, Round, Split, Slim, Header and Grid. You can switch between them
+on the Settings tab.
 
 ![Standard, Round, Split, Slim, Header and Grid](images/designs.jpg)
 
-## Six backgrounds
+## Backgrounds
 
-From frosted glass to Liquid Glass that bends the light at its edges.
-The glass gets darker by itself over bright windows, so the text stays readable.
+If there's a bright window behind the menu, the glass gets a bit darker so you can still
+read the text.
 
 ![Acrylic, Blur, Liquid Glass, Aero, Clear and Solid](images/backgrounds.jpg)
 
-Follows the light and dark mode of Windows, or takes any color you like.
+The menu follows the light or dark mode of Windows, or you pick your own color.
 
 ![Light mode, dark mode and a custom color](images/colors.jpg)
 
-## Search that gets you
+## Search
 
-Just start typing. Programs, Windows settings and files appear as you type. Enter
-opens the top one, and the arrow keys pick another.
+Open the menu and start typing. It finds programs, Windows settings and files, and small
+typos are okay. Enter opens the first result, or you pick another one with the arrow keys.
+Ctrl+Shift+Enter starts a program as administrator.
 
 ![Searching for "sound", "blutooth" and "wallpaper"](images/search.jpg)
 
 ## Effects
 
-All three are off at first. They work with every design and can be combined:
+They're off by default and work with every design.
 
-* **Glow** - the menu lights up in the color of the app under the mouse.
-* **Light edge** - a light follows the mouse along the edge of the menu.
-* **Mono** - app icons are grey and get their color back under the mouse.
+* Glow: the menu lights up in the color of the app you're pointing at.
+* Light edge: a light follows your mouse along the edge of the menu.
+* Mono: app icons stay grey until you point at them.
 
-## Make it yours
+## Changing what's in the menu
 
-* **Your apps:** right-click any program and choose *Add to Start menu*, then drag
-  to sort. If there are more than fit, the list scrolls. Or let the menu fill up with
-  the apps you use most.
-* **Your folders:** right-click the right side to add folders, or to move and remove
-  entries. The built-in ones can be brought back there.
-* **Your picture:** a click opens your user folder.
-* **Everything else:** design, background, color, opacity, effects and text size are on
-  the **Settings** tab.
+* Right-click a program and choose *Add to Start menu*. You can drag your apps to sort them.
+  By default, the rest of the list is filled with the apps you use most.
+* Right-click the right side to add a folder, or to move or remove entries. If you removed
+  one of the built-in entries, you can get it back there too.
+* Click your picture to open your user folder.
 
-## How it differs from other Start menu mods
+## Similar mods
 
-* **Windows 11 Start Menu Styler**, **Compact Start Menu** and **Start Menu Groups**
-  change the menu that comes with Windows. This is a menu of its own.
-* **StartPad**, **Fullscreen Start**, **Siri Plus Launchpad** and the **Windows 8.1/10
-  recreations** replace it with a full-screen launcher, a search bar or tiles. This one
-  is a compact menu with two columns: a list of apps and a list of folders.
-* **Nimbus Menu** and **Top Bar for Windows** bring a Start menu as part of a new dock or
-  bar. This one leaves the taskbar alone.
+Windows 11 Start Menu Styler, Compact Start Menu and Start Menu Groups change the menu that
+comes with Windows. This mod shows its own menu instead.
 
-## Good to know
+StartPad, Fullscreen Start, Siri Plus Launchpad and the Windows 8.1/10 recreations also
+replace the Start menu, but with a fullscreen launcher, a search bar or tiles. Nimbus Menu
+and Top Bar for Windows come with a Start menu as part of their own dock or bar.
 
-* Opens with the Windows key and the Start button. Each can be turned off, if you want
-  to keep the original menu on one of them.
-* A right-click on the Start button still opens the usual Win+X menu, and Win+S still
-  opens Windows search.
-* The Windows 11 taskbar stays as it is. The one in the pictures is my other mod,
-  Clean Taskbar.
-* No Windows files are changed: turn the mod off, and the original Start menu is back.
-* The mod does not connect to the internet. Windhawk itself downloads Microsoft's public
-  symbols when the mod starts for the first time and after some Windows updates, which
-  can take a minute.
-* Ctrl+Shift+Enter starts the selected program as administrator.
-* Made for Windows 11 (64-bit). Use only one Start menu replacement at a time.
-* The menu is available in English and German.
+## Notes
+
+* It opens with the Windows key and the Start button. You can turn off either one if you
+  want to keep the normal menu there.
+* Win+X, right-clicking the Start button and Win+S work as before.
+* The Windows 11 taskbar stays as it is. The one in the pictures is Clean Taskbar, another
+  mod of mine.
+* No Windows files are changed. If you turn the mod off, the normal Start menu is back.
+* The mod doesn't go online. Windhawk itself downloads symbols from Microsoft on the first
+  start and after some Windows updates, which can take a minute.
+* It's for 64-bit Windows 11. Don't use it together with another mod that replaces the
+  Start menu.
+* The menu is in English or German.
 
 Photos in the pictures: [Anders Jildén](https://unsplash.com/photos/uwbajDCODj4),
 [Dave Hoefler](https://unsplash.com/photos/jWM64nraN_Y) and
