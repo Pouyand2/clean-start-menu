@@ -14,6 +14,10 @@ It's a mod for [Windhawk](https://windhawk.net).
 There are six: Standard, Round, Split, Slim, Header and Grid. You can switch between them
 on the Settings tab.
 
+The menu opens on the left or in the middle, depending on the taskbar alignment you picked in
+Windows. It sits right at the taskbar. If you'd rather have a little space around it, like
+other Windows 11 flyouts, there's a setting for that too.
+
 ![Standard, Round, Split, Slim, Header and Grid](images/designs.jpg)
 
 ## Backgrounds
@@ -51,6 +55,9 @@ They're off by default and work with every design.
   By default, the rest of the list is filled with the apps you use most.
 * Right-click the right side to add a folder, or to move or remove entries. If you removed
   one of the built-in entries, you can get it back there too.
+* Folders you added can have their own icon: right-click the folder and choose *Change icon*.
+* Lots of folders? In the settings you can put them all into one entry, *My folders*, that opens
+  to the side. Then the menu doesn't get taller with every folder.
 * Click your picture to open your user folder.
 
 ## Compared to other Start menu mods
